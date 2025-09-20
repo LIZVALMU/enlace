@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html dir=ltr lang=es>
+<!-- Copyright (c) 2000, 2013, Oracle and/or its affiliates. All rights reserved. -->
+<!--
+* ***************************************************************
+*  This software and related documentation are provided under a
+*  license agreement containing restrictions on use and
+*  disclosure and are protected by intellectual property
+*  laws. Except as expressly permitted in your license agreement
+*  or allowed by law, you may not use, copy, reproduce,
+*  translate, broadcast, modify, license, transmit, distribute,
+*  exhibit, perform, publish or display any part, in any form or
+*  by any means. Reverse engineering, disassembly, or
+*  decompilation of this software, unless required by law for
+*  interoperability, is prohibited.
+*  The information contained herein is subject to change without
+*  notice and is not warranted to be error-free. If you find any
+*  errors, please report them to us in writing.
+*
+*  Copyright (C) 1988, 2017, Oracle and/or its affiliates.
+*  All Rights Reserved.
+* ***************************************************************
+-->
+
+<!-- Mirrored from enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?cmd=login&trace=y&languageCd=ESP by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 20 Sep 2025 21:04:12 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+<title>Conexión Oracle PeopleSoft</title>
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,user-scalable=yes">  
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<script language="JavaScript">
+    var sDomain = ".escuelaing.edu.co";
+    try {
+        document.domain = ".escuelaing.edu.co";
+    }
+    catch (err) {; }
+</script>
+<style id="ptfb" type="text/css">body{display:none;}</style>
+<script type="text/javascript">
+if (self === top) {
+    var fb = document.getElementById("ptfb");
+    fb.parentNode.removeChild(fb);
+} else {
+    try { 
+        top.location = self.location;
+    } catch(ex) {}
+}
+</script>
+<link  type="text/css" href="../../ECCS92PR/signin.css" rel="stylesheet">
+<script type="text/javascript" src="../../ECCS92PR/signin.js"></script>
+</head>
+<body onload="ptSignon().trace();">
+  <div id="pswrapper">
+    <form id="login" name="login" method="post" action="https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?&amp;cmd=login&amp;languageCd=ESP" autocomplete="off">
+      <input type="hidden" name="httpPort" value="">
+      <input type="hidden" id="timezoneOffset" name="timezoneOffset" value="0">
+      <input type="hidden" id="ptmode" name="ptmode" value="f">
+      <input type="hidden" id="ptlangcd" name="ptlangcd" value="ESP">
+      <div class="signonMain">
+         <img src="../../ECCS92PR/images/Enlace_Acad_Header.png" class="ps-staticimg" alt="Conexión Oracle PeopleSoft" title="Conexión Oracle PeopleSoft">
+         <div class="ps_signinentry">
+              
+           <div> 
+               <span class="ps_label-show" id="ptLabelUserid"><label for="userid">ID Usuario</label></span>
+           </div>
+              <div class="ps_box-control">
+                 <input type="text" id="userid" name="userid" value="" title="ID Usuario">
+              </div>
+           <div>
+               <span class="ps_label-show" id="ptLabelPassword"><label for="pwd">Contraseña</label></span>
+           </div>
+            <div class="ps_box-control">
+                 <input type="password" id="pwd" name="pwd"  value="" title="Contraseña" >
+            </div>
+            <div id="ptformfactorset" class="ps_hide">
+                <div>
+                    <span class="ps_label-show" id="ptLabelSelect"><label for="ps_select_box">Form Factor</label></span>
+                </div>
+                <div id="ps_select_parent" >
+                    <div id= "ps_select_box" class="ps_box-control">
+                        <select id="ptformfactor" name="ptformfactor" class="ps_select ps_formfactor" title="Form Factor" onchange="javascript: applyFormFactor()">
+                        <option value="" title="">Default</option>
+                        <option value="0" title="Small">Small</option>
+                        <option value="1" title="Medium">Medium</option>
+                        <option value="2" title="Large">Large</option>
+                        <option value="3" title="Extra Large">Extra Large</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="ps_box-button">
+                <input name="Submit" type="submit" class="ps-button" value="Conectar" aria-label='Para activar el modo del lector de pantalla, marque la casilla "Activar Modo Lector Pantalla" antes de conectarse. Conexión'>
+            </div>
+            <div class="ps_box-button">
+                <input type="checkbox" name="accessible" id="accessible">
+               	<label for="accessible">Activar Modo Lector Pantalla</label>
+           	</div>
+              <div id="pttracesettings">
+	            <div id="sql" class="traceCols">
+	                <h5>SQL trace settings</h5>
+	                <div><input type="checkbox" name="sql.stmts" id="sql.stmts"><label for="sql.stmts"> SQL statements</label></div>
+                    <div><input type="checkbox" name="sql.stmtVars" id="sql.stmtVars"><label for="sql.stmtVars"> SQL statement variables</label></div>
+                    <div><input type="checkbox" name="sql.cur" id="sql.cur"><label for="sql.cur"> SQL connect, disconnect, commit, rollback</label></div>
+                    <div><input type="checkbox" name="sql.fetch" id="sql.fetch"><label for="sql.fetch"> SQL fetch</label></div>
+                    <div><input type="checkbox" name="sql.other" id="sql.other"><label for="sql.other"> All other SQL API calls except SSBs</label></div>
+                    <div><input type="checkbox" name="sql.ssbs" id="sql.ssbs"><label for="sql.ssbs"> Set select buffer calls (SSBs)</label></div>
+                    <div><input type="checkbox" name="sql.dbAPI" id="sql.dbAPI"><label for="sql.dbAPI"> Database-specific API calls</label></div>                   		  
+	            </div>
+                <div id="pcode" class="traceCols">
+                    <h5> PeopleCode trace settings </h5>
+                    <div><input type="checkbox" name="pc.eval" id="pc.eval"><label for="pc.eval"> Evaluator instructions</label></div>
+                    <div><input type="checkbox" name="pc.list" id="pc.list"><label for="pc.list"> List program</label></div>
+                    <div><input type="checkbox" name="pc.assign" id="pc.assign"><label for="pc.assign"> Variable assignments</label></div>
+                    <div><input type="checkbox" name="pc.fetch" id="pc.fetch"><label for="pc.fetch"> Fetched values</label></div>
+                    <div><input type="checkbox" name="pc.stack" id="pc.stack"><label for="pc.stack"> Evaluator stack</label></div>
+                    <div><input type="checkbox" name="pc.progs" id="pc.progs"><label for="pc.progs"> Program starts</label></div>
+                    <div><input type="checkbox" name="pc.extFn" id="pc.extFn"><label for="pc.extFn"> External function calls</label></div>
+                    <div><input type="checkbox" name="pc.intFn" id="pc.intFn"><label for="pc.intFn"> Internal function calls</label></div>
+                    <div><input type="checkbox" name="pc.fnParms" id="pc.fnParms"><label for="pc.fnParms"> Function parameter values</label></div>
+                    <div><input type="checkbox" name="pc.fnRet" id="pc.fnRet"><label for="pc.fnRet"> Function return values</label></div>
+                    <div><input type="checkbox" name="pc.stmts" id="pc.stmts"><label for="pc.stmts"> Each statement</label></div>
+                </div>
+
+                <div id="component" class="traceCols">
+                    <h5>Component Processor trace settings </h5>
+                    <div><input type="checkbox" name="ppr.dumppanel" id="ppr.dumppanel"><label for="ppr.dumppanel"> Page Structures at Init<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.dumpbufs" id="ppr.dumpbufs"><label for="ppr.dumpbufs"> Component Buffers at Init<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.dumpsvc" id="ppr.dumpsvc"><label for="ppr.dumpsvc"> Component Buffers before/after service<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.dumpscrollsel" id="ppr.dumpscrollsel"><label for="ppr.dumpscrollsel"> Component Buffers after scrollselect<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.dumpmodal" id="ppr.dumpmodal"><label for="ppr.dumpmodal"> Component Buffers after modal page<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.dumpsave" id="ppr.dumpsave"><label for="ppr.dumpsave"> Component Buffers before Save<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.dumpinsert" id="ppr.dumpinsert"><label for="ppr.dumpinsert"> Component Buffers after row insert<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.tracedefaults" id="ppr.tracedefaults"><label for="ppr.tracedefaults"> Default Processing<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.dumpprm" id="ppr.dumpprm"><label for="ppr.dumpprm"> PRM Contents<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.showcounters" id="ppr.showcounters"><label for="ppr.showcounters"> Internal counters (debug build only)<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.dumpmemstats" id="ppr.dumpmemstats"><label for="ppr.dumpmemstats"> Memory stats at Init<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.keylist" id="ppr.keylist"><label for="ppr.keylist"> Keylist Generation<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.workrec" id="ppr.workrec"><label for="ppr.workrec"> Work Record Flagging<label></label></label></div>
+                    <div><input type="checkbox" name="ppr.reldispl" id="ppr.reldispl"><label for="ppr.reldispl"> Related Displays<label></label></label></div>
+                </div>
+                <div id="page" class="traceCols">
+                    <h5> Page Generation trace settings </h5>
+                    <div><input type="checkbox" name="pia.loghtmlerr" id="pia.loghtmlerr"><label for="pia.loghtmlerr"> Log page generation errors</label></div>
+                    <div><input type="checkbox" name="pia.showlayout" id="pia.showlayout"><label for="pia.showlayout"> Show table layout</label></div>
+                    <div><input type="checkbox" name="pia.annotateoverlap" id="pia.annotateoverlap"><label for="pia.annotateoverlap"> Source annotation for overlap</label></div>
+                    <div><input type="checkbox" name="pia.tracetablegen" id="pia.tracetablegen"><label for="pia.tracetablegen"> Detailed table gen trace</label></div>
+                    <div><input type="checkbox" name="pia.inlinestylesheet" id="pia.inlinestylesheet"><label for="pia.inlinestylesheet"> Inline stylesheet</label></div>
+                    <div><input type="checkbox" name="pia.unminifiedjavascript" id="pia.unminifiedjavascript"><label for="pia.unminifiedjavascript"> Unminified javascript</label></div>
+                    <div><input type="checkbox" name="pia.qatesting" id="pia.qatesting"><label for="pia.qatesting"> Extra markup needed for QA</label></div>
+                    <div><input type="checkbox" name="pia.formatsrc" id="pia.formatsrc"><label for="pia.formatsrc"> Format source</label></div>
+                    <div><input type="checkbox" name="pia.savefile" id="pia.savefile"><label for="pia.savefile"> Save source in files</label></div>
+                    <div><input type="checkbox" name="pia.debugjavascript" id="pia.debugjavascript"><label for="pia.debugjavascript"> Include javascript debugging</label></div>
+                    <div><input type="checkbox" name="pia.logformdata" id="pia.logformdata"><label for="pia.logformdata"> Log form data</label></div>
+                    <div><input type="checkbox" name="pia.logkeyerrors" id="pia.logkeyerrors"><label for="pia.logkeyerrors"> Log unknown parameters</label></div>
+                </div>
+        </div>
+        <IMG SRC="../../ECCS92PR/images/Enlace_Acad_Footer.png" width="100%" alt="" />
+  	    <footer id="ptfooter" class="ps_footer_text ">Copyright &copy; 2000, 2017, Oracle y/o sus filiales. Todos los derechos reservados.</footer>
+        </div>
+      </div>
+    </form>
+  </div>
+</body>
+
+<!-- Mirrored from enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?cmd=login&trace=y&languageCd=ESP by HTTrack Website Copier/3.x [XR&CO'2014], Sat, 20 Sep 2025 21:04:12 GMT -->
+</html>

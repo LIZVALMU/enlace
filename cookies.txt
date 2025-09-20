@@ -1,0 +1,13 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	X-Oracle-BMC-LBS-Campus	91d9e3cf2c1a6e76c4ae93daeefea84a8594b384
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	ExpirePage	https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	PS_TOKEN	qAAAAAQDAgEBAAAAvAIAAAAAAAAsAAAABABTaGRyAk4Adwg4AC4AMQAwABRQgJnEtTy3jTVt2MMJ9bOrQcXKSmgAAAAFAFNkYXRhXHicHYpBDkAwEEVfEUtLt2hTUsRaSlg1wdoxXM7hfGYy781P/g0UeWaM/GT8U0cmVjYWLt1JZOeg/JSokjQrX2rthBZPS4eVR/HLlkZ2+oLYaB296BnkHl4bCA0K
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	PS_TokenSite	https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?enlace-8000-PORTAL-PSJSESSIONID
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	PS_DEVICEFEATURES	new:1
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	enlace-8000-PORTAL-PSJSESSIONID	IPBo8Q89ox0J7FvJUA-f7RcvAxk9LGL6!523205519
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	PS_LOGINLIST	-1
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	PS_TOKENEXPIRE	-1
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	lcsrftoken	0WqQ/9BJexADBvUC+pf/Fb2XEZn+gwTm0yIcjSj5J/Q=
+.escuelaing.edu.co	TRUE	/	FALSE	1999999999	PS_LASTSITE	-1
+

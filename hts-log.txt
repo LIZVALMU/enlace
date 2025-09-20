@@ -1,0 +1,17 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 20 Sep 2025 16:04:08 at https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?&cmd=login&languageCd=ESP +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "es, en, *" https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?&cmd=login&languageCd=ESP -O1 "C:\Mis lugares Web\enlace" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+16:04:09	Warning: 	Moved Temporarily for https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?&cmd=login&languageCd=ESP
+16:04:09	Warning: 	File has moved from https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?&cmd=login&languageCd=ESP to https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?&cmd=login&languageCd=ESP&
+16:04:12	Error: 	"Not Found" (404) at link https://enlace-academico.escuelaing.edu.co/ECCS92PR/images/ecoling/Enlace_Acad_Header.png (from https://enlace-academico.escuelaing.edu.co/ECCS92PR/signin.css)
+16:04:12	Warning: 	Moved Temporarily for https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/Firefox/
+16:04:12	Warning: 	File has moved from https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/Firefox/ to https://enlace-academico.escuelaing.edu.co/psp/ECCS92PR/?cmd=logout&errorCode=129&languageCd=ESP&
+16:04:13	Error: 	"Not Found" (404) at link https://enlace-academico.escuelaing.edu.co/~maf.device~/www/js/base.js (from https://enlace-academico.escuelaing.edu.co/ECCS92PR/signin.js)
+
+HTTrack Website Copier/3.49-2 mirror complete in 5 seconds : 16 links scanned, 11 files written (127706 bytes overall) [139072 bytes received at 27814 bytes/sec], 8.0 requests per connection
+(2 errors, 4 warnings, 0 messages)
